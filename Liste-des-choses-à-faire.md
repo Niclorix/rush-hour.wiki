@@ -1,6 +1,6 @@
-* :warning: fusionner les fichiers test_game1.c et test_game2.c -> test_game.c
-* :warning: fusionner les fichiers test_piece1.c et test_piece2.c -> test_piece.c
-* :warning: fusionner les fichiers ane-rouge.c et rush-hour.c -> play.c
+* :warning: fusionner les fichiers test_game1.c et test_game2.c -> test_game.c (penser au Makefile)
+* :warning: fusionner les fichiers test_piece1.c et test_piece2.c -> test_piece.c (penser au Makefile)
+* :warning: fusionner les fichiers ane-rouge.c et rush-hour.c -> play.c (penser au Makefile)
 * ajouter la fonction qui lit une configuration :<br>
   file format :<br>
   first line : <grid_width> <grid_height><br>
