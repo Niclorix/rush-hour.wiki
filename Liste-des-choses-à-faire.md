@@ -11,7 +11,8 @@
 * (OPT) ajouter une fonction qui crée une configuration en demandant d'entrer des valeurs
 * faireu ne fonction qui clean le buffer stdin automatiquement (regarder dans play.c)
 * après la fusions des tests, importer test_piece.c dans test_game.c et appellé le main de test_piece dans test_game.c afin d'effectuer un seul test
-* faire une grille plus grande dans test_piece fonction test_intersect:
-* vérifier que ça retourne pas true pour une piece de coordonné (81,9) et une autre piece de coordonnée (8,19)
+* faire une grille plus grande dans test_piece fonction test_intersect:<br>
+  vérifier que ça retourne pas true pour une piece de coordonné (81,9) et une autre piece de coordonnée (8,19)<br>
+* regarder poruquoi il y a du code non executé selon gcov dans test_piece.c
 * dans new_game, faire attention à ce que la liste de piece soit valide (valide = pas deux fois la même piece, aucunes pièces qui s'intersectent, pas de piece en dehors de la grille) et afficher un message d'erreur sinon.
-* 
+* ajouter un dossier 'configuration' qui contiendrai plusieurs configurations pour jouer.
