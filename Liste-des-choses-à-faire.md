@@ -16,3 +16,4 @@
 * regarder poruquoi il y a du code non executé selon gcov dans test_piece.c
 * dans new_game, faire attention à ce que la liste de piece soit valide (valide = pas deux fois la même piece, aucunes pièces qui s'intersectent, pas de piece en dehors de la grille) et afficher un message d'erreur sinon.
 * ajouter un dossier 'configuration' qui contiendrai plusieurs configurations pour jouer.
+* (vérif) voir si on peut factoriser du code dans test_game2
