@@ -7,7 +7,7 @@
   second line : <number of pieces><br>
   next lines (1 line per piece) :<br>
   <x> <y> <width> <height> <can_move_x> <can_move_y><br>
-exemple : https://moodle1.u-bordeaux.fr/mod/resource/view.php?id=104226
+  exemple : https://moodle1.u-bordeaux.fr/mod/resource/view.php?id=104226
 * après la fusions des tests, importer test_piece.c dans test_game.c et appellé le main de test_piece dans test_game.c afin d'effectuer un seul test
 * faire une grille plus grande dans test_piece fonction test_intersect:
 * vérifier que ça retourne pas true pour une piece de coordonné (81,9) et une autre piece de coordonnée (8,19)
