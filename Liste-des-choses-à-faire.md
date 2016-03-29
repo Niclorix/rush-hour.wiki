@@ -6,7 +6,7 @@
   first line : <grid_width> <grid_height><br>
   second line : <number of pieces><br>
   next lines (1 line per piece) :<br>
-  <x> <y> <width> <height> <can_move_x> <can_move_y><br>
+  <x> <y> <width> <height> <can_move_x> <can_move_y>
   exemple : https://moodle1.u-bordeaux.fr/mod/resource/view.php?id=104226
 * après la fusions des tests, importer test_piece.c dans test_game.c et appellé le main de test_piece dans test_game.c afin d'effectuer un seul test
 * faire une grille plus grande dans test_piece fonction test_intersect:
