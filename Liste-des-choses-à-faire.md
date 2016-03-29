@@ -19,3 +19,5 @@
 * (vérif) voir si on peut factoriser du code dans test_game2
 * (opt) ajouter une fonction échec (failure (char* msg)) qui retourne un message d'erreur
 * (opt) permettre de quitter le jeu rush hour / ane rouge pendant une partie
+* SOLVEUR : Alexandre et Ny andry
+* Interface Graphique (optionnelle mais importante) : Alexandre + ?...
