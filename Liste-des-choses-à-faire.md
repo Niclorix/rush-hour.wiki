@@ -1,6 +1,6 @@
-* fusionner les fichiers test_game1.c et test_game2.c -> test_game.c
-* fusionner les fichiers test_piece1.c et test_piece2.c -> test_piece.c
-* fusionner les fichiers ane-rouge.c et rush-hour.c -> play.c
+* :warning: fusionner les fichiers test_game1.c et test_game2.c -> test_game.c
+* :warning: fusionner les fichiers test_piece1.c et test_piece2.c -> test_piece.c
+* :warning: fusionner les fichiers ane-rouge.c et rush-hour.c -> play.c
 * ajouter la fonction qui lit une configuration :<br>
   file format :<br>
   first line : <grid_width> <grid_height><br>
@@ -8,6 +8,8 @@
   next lines (1 line per piece) :<br>
   x y width height can_move_x can_move_y <br>
   exemple : https://moodle1.u-bordeaux.fr/mod/resource/view.php?id=104226
+* (OPT) ajouter une fonction qui crée une configuration en demandant d'entrer des valeurs
+* faireu ne fonction qui clean le buffer stdin automatiquement (regarder dans play.c)
 * après la fusions des tests, importer test_piece.c dans test_game.c et appellé le main de test_piece dans test_game.c afin d'effectuer un seul test
 * faire une grille plus grande dans test_piece fonction test_intersect:
 * vérifier que ça retourne pas true pour une piece de coordonné (81,9) et une autre piece de coordonnée (8,19)
