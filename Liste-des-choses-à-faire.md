@@ -1,12 +1,12 @@
 * fusionner les fichiers test_game1.c et test_game2.c -> test_game.c
 * fusionner les fichiers test_piece1.c et test_piece2.c -> test_piece.c
 * fusionner les fichiers ane-rouge.c et rush-hour.c -> play.c
-* ajouter la fonction qui lit une configuration :
-  file format :
-  first line : <grid_width> <grid_height>
-  second line : <number of pieces>
-  next lines (1 line per piece) :
-  <x> <y> <width> <height> <can_move_x> <can_move_y>
+* ajouter la fonction qui lit une configuration :<br>
+  file format :<br>
+  first line : <grid_width> <grid_height><br>
+  second line : <number of pieces><br>
+  next lines (1 line per piece) :<br>
+  <x> <y> <width> <height> <can_move_x> <can_move_y><br>
 exemple : https://moodle1.u-bordeaux.fr/mod/resource/view.php?id=104226
 * après la fusions des tests, importer test_piece.c dans test_game.c et appellé le main de test_piece dans test_game.c afin d'effectuer un seul test
 * faire une grille plus grande dans test_piece fonction test_intersect:
